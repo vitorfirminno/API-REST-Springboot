@@ -1,5 +1,10 @@
 package sp.senai.sistema.repository;
 
-public interface UsuarioRepository {
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import sp.senai.sistema.model.Usuario;
+
+public interface UsuarioRepository extends JpaRepository<Usuario, Long> {
+
 
 }
